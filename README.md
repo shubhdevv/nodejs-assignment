@@ -75,5 +75,4 @@ npm run dev
 
 See `postman/school-apis.postman_collection.json` or import the raw JSON below.
 
-## License
-MIT
+
